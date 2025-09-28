@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "236730539757",
+    "project_id": "chalisa-path-76d54",
+    "storage_bucket": "chalisa-path-76d54.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:236730539757:android:c0a6a80c161fc57734f6e4",
+        "android_client_info": {
+          "package_name": "com.rp.chalisapath"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqulD3f-fDMa18YFHD-Cs9YhoTi3uKZCM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
